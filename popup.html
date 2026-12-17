@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TABWISE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <header class="header">
+      <div class="brand">
+        <div class="logo">T</div>
+        <div>
+          <h1>TABWISE</h1>
+          <p>Smart Tab Manager</p>
+        </div>
+      </div>
+      <span class="status">● Active</span>
+    </header>
+
+    <section class="welcome">
+      <h2>Your browser, organized.</h2>
+      <p>Manage your tabs without the mess.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <span>Open tabs</span>
+        <h2 id="tabCount">0</h2>
+      </div>
+      <div class="stat-card">
+        <span>Saved tabs</span>
+        <h2 id="savedCount">0</h2>
+      </div>
+    </section>
+
+    <section class="search-section">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search your saved websites..."
+      >
+    </section>
+
+    <section class="actions">
+      <button id="saveCurrentTab" class="primary">
+        + Save Current Tab
+      </button>
+      <button id="saveAllTabs" class="secondary">
+        Save All Tabs
+      </button>
+    </section>
+
+    <section class="saved-section">
+      <div class="section-heading">
+        <h3>Saved websites</h3>
+        <button id="clearAll">Clear all</button>
+      </div>
+
+      <div id="savedTabs" class="saved-list">
+        <p class="empty">Your saved websites will appear here.</p>
+      </div>
+    </section>
+
+    <footer>
+      Made with care by TABWISE
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

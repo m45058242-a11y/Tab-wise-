@@ -1,0 +1,15 @@
+
+{
+  "manifest_version": 3,
+  "name": "TABWISE - Smart Tab Manager",
+  "version": "1.0.0",
+  "description": "Save, search and organize your browser tabs easily.",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TABWISE"
+  }
+}
